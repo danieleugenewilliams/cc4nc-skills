@@ -29,15 +29,19 @@ adapt with the person:
   that connector's list and add them to `deny`.
 - **Email:** connect it read-only. If the connector offers send, label, archive or delete
   tools, deny them.
-- **Moves out of the folder:** keep `mv` on `ask` until the person has watched the hand-offs
-  work for two weeks.
+- **Moves:** `mv` on `ask` means the person approves every move, including routine ones inside
+  the folder. That's the point of the first two weeks. After that, they can move `mv` to
+  `allow` and keep hand-offs as an instruction, or keep approving.
+- **`scripts/drain.sh`:** running it is one approval. The moves inside it aren't asked about
+  separately, which is why it only ever moves files from drop folders into `processing/`.
 
 Check the current Claude Code documentation for the exact permission syntax before relying on
 it, and show the person the final file.
 
-## In the Claude app
+## In the Claude desktop app
 
-The app asks before using connected tools that act on outside services. Tell the person to keep
+Use the skill with the tax-year folder connected, so the ledgers last between
+conversations. The app asks before using connected tools that act on outside services. Tell the person to keep
 those approvals on for accounting, banking and email connectors, and never to switch them to
 "always allow" for anything that writes.
 

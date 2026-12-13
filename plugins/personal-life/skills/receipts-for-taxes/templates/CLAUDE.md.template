@@ -2,6 +2,17 @@
 
 This folder uses the receipts-for-taxes skill. These are the parts only I can decide.
 
+## My ledgers
+
+<!-- One line each: ledger name, what goes in it, whether it has its own drop folder. -->
+- business: <what it covers, e.g. my consulting business>. Drop folder: <yes/no>
+- medical: <e.g. my family's medical costs>. Drop folder: <yes/no>
+- personal: <e.g. everyday household spending>. Drop folder: <yes/no>
+- <e.g. rental-maple: the duplex I own on Maple. Drop folder: no (use inbox/)>
+- <e.g. side-etsy: my print shop. Drop folder: yes>
+
+Receipts I'm unsure about go in inbox/.
+
 ## Not mine to file
 
 <!-- One line each: what it is, how to recognize it, where it goes instead. -->
@@ -16,6 +27,9 @@ This folder uses the receipts-for-taxes skill. These are the parts only I can de
 - <e.g. Medical expense total with the receipts list>
 - <e.g. Business expenses by category for the year>
 
+Questions to ask them (from my ledgers):
+- <e.g. rental-maple: How do you want repairs separated from improvements?>
+
 ## Waits for my approval
 
 - Anything that touches accounting software, a bank or any outside system
@@ -25,4 +39,5 @@ This folder uses the receipts-for-taxes skill. These are the parts only I can de
 
 ## Notes
 
-- Answered on <date>. Review again when something in my life changes.
+- Answered on <date>. Review again when something in my life changes, and ask to add a
+  ledger when it does.

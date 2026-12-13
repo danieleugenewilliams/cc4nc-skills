@@ -10,7 +10,7 @@
       "name": "personal-life",
       "source": "./plugins/personal-life",
       "description": "Skills for running your own life. First: receipts-for-taxes.",
-      "version": "1.0.1"
+      "version": "1.1.0"
     }
   ]
 }

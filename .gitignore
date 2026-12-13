@@ -1,0 +1,3 @@
+# Release builds, attached to GitHub releases instead of committed
+*.zip
+release-notes-*.md

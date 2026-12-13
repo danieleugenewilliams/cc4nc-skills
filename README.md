@@ -12,7 +12,7 @@ and how to fit it to your own life.
 
 | Skill | Portfolio | Version | What it does |
 |---|---|---|---|
-| [receipts-for-taxes](plugins/personal-life/skills/receipts-for-taxes/SKILL.md) | Personal life | 1.0.1 | Turns a year of receipts and bank statements into clean ledgers for your accountant |
+| [receipts-for-taxes](plugins/personal-life/skills/receipts-for-taxes/SKILL.md) | Personal life | 1.1.0 | Turns a year of receipts and bank statements into clean ledgers for your accountant, shaped to your life (a rental, a side business and more) |
 
 More are coming in both portfolios: personal life, and executive.
 
@@ -22,16 +22,22 @@ More are coming in both portfolios: personal life, and executive.
 that has Claude show you the skill, explain what it will never do, and install it only after you
 say yes.
 
-**Claude app:** download the skill folder as a zip and upload it as a skill in Claude's settings.
+**Claude desktop app:** download the skill's zip from the library page or from this repo's
+[releases](https://github.com/danieleugenewilliams/cc4nc-skills/releases), upload it as a skill
+in Claude's settings, then use it in Cowork with your tax-year folder connected. A plain chat
+can't keep the folder between conversations.
 
 **Claude Code:**
 
 ```
-/plugin marketplace add danieleugenewilliams/cc4nc-skills
+/plugin marketplace add danieleugenewilliams/cc4nc-skills#v1.1.0
 /plugin install personal-life@cc4nc-skills
 ```
 
-Always link to a tagged version (for example `v1.0.1`) rather than the main branch, so the
+The one-line install doesn't show you the files first, so read them at the tag before you run
+it. Each release's notes and the library page give the commands for that version.
+
+Always link to a tagged version (for example `v1.1.0`) rather than the main branch, so the
 skill you reviewed is the skill you install.
 
 ## Before you install anything
