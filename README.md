@@ -12,7 +12,7 @@ and how to fit it to your own life.
 
 | Skill | Portfolio | Version | What it does |
 |---|---|---|---|
-| [receipts-for-taxes](plugins/personal-life/skills/receipts-for-taxes/SKILL.md) | Personal life | 1.0.0 | Turns a year of receipts and bank statements into clean ledgers for your accountant |
+| [receipts-for-taxes](plugins/personal-life/skills/receipts-for-taxes/SKILL.md) | Personal life | 1.0.1 | Turns a year of receipts and bank statements into clean ledgers for your accountant |
 
 More are coming in both portfolios: personal life, and executive.
 
@@ -31,7 +31,7 @@ say yes.
 /plugin install personal-life@cc4nc-skills
 ```
 
-Always link to a tagged version (for example `v1.0.0`) rather than the main branch, so the
+Always link to a tagged version (for example `v1.0.1`) rather than the main branch, so the
 skill you reviewed is the skill you install.
 
 ## Before you install anything
@@ -39,3 +39,7 @@ skill you reviewed is the skill you install.
 Read the skill first. Every skill here starts with a plain list of what it will never do. If a
 skill from anywhere, including this repo, asks Claude to skip showing you what it's about to do,
 don't install it.
+
+## License
+
+MIT. See [LICENSE](LICENSE). Use, adapt and share these skills freely.
