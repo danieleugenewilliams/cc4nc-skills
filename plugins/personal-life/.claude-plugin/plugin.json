@@ -1,0 +1,12 @@
+{
+  "name": "personal-life",
+  "displayName": "Personal Life Skills",
+  "version": "1.0.0",
+  "description": "Claude skills for running your own life: receipts and taxes first, more to come. Each one files, sorts and drafts; you approve anything that touches money or outside services.",
+  "author": {
+    "name": "Daniel Williams",
+    "url": "https://dewilliams.co"
+  },
+  "homepage": "https://claudecodefornoncoders.substack.com",
+  "keywords": ["personal", "receipts", "taxes", "household", "personal-finance"]
+}
