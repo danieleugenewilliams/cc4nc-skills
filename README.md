@@ -46,6 +46,16 @@ Read the skill first. Every skill here starts with a plain list of what it will 
 skill from anywhere, including this repo, asks Claude to skip showing you what it's about to do,
 don't install it.
 
+## Releasing a skill
+
+Every release ships with its zip and its release notes:
+
+1. Bump the version in the skill's `CHANGELOG.md`, `plugin.json` and `marketplace.json`.
+2. Run `python3 tools/release.py <skill-name>`. It checks that the three versions agree, builds
+   `dist/<skill>-v<version>.zip` and writes `releases/<skill>-v<version>.md`.
+3. Read the notes, edit them if needed, then run it again with `--publish` to commit, tag,
+   push and create the GitHub release with the zip attached.
+
 ## License
 
 MIT. See [LICENSE](LICENSE). Use, adapt and share these skills freely.

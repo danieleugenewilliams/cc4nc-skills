@@ -1,3 +1,3 @@
-# Release builds, attached to GitHub releases instead of committed
-*.zip
-release-notes-*.md
+# Release zips are attached to GitHub releases, not committed
+dist/
+_to_delete/
